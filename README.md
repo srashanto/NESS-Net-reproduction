@@ -2,7 +2,7 @@
 
 This repository documents a two-stage training run for [Zheng et al., 2026](https://doi.org/10.1109/TCSVT.2026.3673067). Both NESS-Net stages were trained on Kaggle using the [authors’ code](https://github.com/EricLie-c/NESS-Net/tree/7b3d6316fab568637315751ce406c41d6b75e93a) and a Microsoft ImageNet-22K Swin-B backbone. No trained NESS-Net weights from the authors were used.
 
-[Research report](NESS_Net_Reproduction.pdf) · [All benchmark scores and differences](NESS_comparison.csv)
+[Research report](NESS_Net_Reproduction_Final_Report.pdf) · [All benchmark scores and differences](NESS_comparison.csv)
 
 ## Results
 
