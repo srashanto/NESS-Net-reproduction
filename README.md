@@ -25,4 +25,4 @@ Open the folder in VS Code or import individual notebooks into Kaggle. Use two T
 2. Attach NESS_general_35.pth to [refinement](kaggle_refinement_epoch_01.ipynb). Continue to epoch 30 with batch size 2. The [last run](kaggle_refinement_30.ipynb) resumes from completed epoch 29.
 3. Attach NESS_refinement_30.pth and the test archive to [evaluation](kaggle_evaluation.ipynb). The [evaluation script](evaluate_ness.py) checks prediction filenames before computing metrics.
 
-The remaining notebooks preserve session-specific retries and recovery options. Do not run every file in alphabetical order. Datasets, weights and the upstream checkout are excluded. ChatGPT and Codex assisted with notebook adaptation, Kaggle execution, verification and reporting.
+The remaining notebooks preserve session-specific retries and recovery options. Do not run every file in alphabetical order. Datasets, weights and the upstream checkout are excluded. AI tools assisted with notebook adaptation, Kaggle execution, verification and reporting.
